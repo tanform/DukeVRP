@@ -1486,6 +1486,182 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &19412393
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 19412394}
+  - component: {fileID: 19412396}
+  - component: {fileID: 19412395}
+  m_Layer: 9
+  m_Name: PipeTempText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &19412394
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 19412393}
+  m_LocalRotation: {x: 0.7071068, y: -0.7071067, z: 0.000000059604645, w: 0.00000016335964}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.0022736122, y: 0.0022736122, z: 0.002273612}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 977544702}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.00458, y: -0.02279}
+  m_SizeDelta: {x: 20, y: 5}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &19412395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 19412393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "53,16\xB0C"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 2118840133}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 0
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: -15
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 0
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0.20074558, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  _SortingLayer: 0
+  _SortingLayerID: 0
+  _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 19412396}
+  m_maskType: 0
+--- !u!23 &19412396
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 19412393}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 257
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1001 &26397372
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2079,7 +2255,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -2094,7 +2270,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -3906,6 +4082,83 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: fad182e413ef1d84780aa94c9ccbf60d, type: 3}
   m_PrefabInstance: {fileID: 97993179}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &98951041
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 98951042}
+  - component: {fileID: 98951043}
+  - component: {fileID: 98951044}
+  m_Layer: 0
+  m_Name: Player
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &98951042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98951041}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.367, y: 1.07, z: -3.426}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2021662752}
+  - {fileID: 1760210966}
+  - {fileID: 1579128380}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &98951043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98951041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb67c6d78b3a6a64ca670ae7efdc26d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  movementSpeed: 5
+  orientation: {fileID: 1760210966}
+--- !u!54 &98951044
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98951041}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0.3
+  m_AngularDrag: 0.5
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 1
+  m_Constraints: 80
+  m_CollisionDetection: 1
 --- !u!1 &100230095
 GameObject:
   m_ObjectHideFlags: 0
@@ -5565,7 +5818,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -5580,7 +5833,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -9045,6 +9298,301 @@ RectTransform:
   m_AnchoredPosition: {x: 0.24017334, y: -0.034552097}
   m_SizeDelta: {x: 1920, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &189801289
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 189801290}
+  - component: {fileID: 189801293}
+  - component: {fileID: 189801292}
+  - component: {fileID: 189801291}
+  - component: {fileID: 189801294}
+  m_Layer: 0
+  m_Name: Camera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &189801290
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189801289}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1569354330}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &189801291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189801289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c1ce4fb46143f46bc5cb5224c934f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clearColorMode: 0
+  backgroundColorHDR: {r: 0.025, g: 0.07, b: 0.19, a: 0}
+  clearDepth: 1
+  volumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  volumeAnchorOverride: {fileID: 0}
+  antialiasing: 0
+  SMAAQuality: 2
+  dithering: 0
+  stopNaNs: 0
+  taaSharpenStrength: 0.5
+  TAAQuality: 1
+  taaSharpenMode: 0
+  taaRingingReduction: 0
+  taaHistorySharpening: 0.35
+  taaAntiFlicker: 0.5
+  taaMotionVectorRejection: 0
+  taaAntiHistoryRinging: 0
+  taaBaseBlendFactor: 0.875
+  taaJitterScale: 1
+  physicalParameters:
+    m_Iso: 200
+    m_ShutterSpeed: 0.005
+    m_Aperture: 16
+    m_FocusDistance: 10
+    m_BladeCount: 5
+    m_Curvature: {x: 2, y: 11}
+    m_BarrelClipping: 0.25
+    m_Anamorphism: 0
+  flipYMode: 0
+  xrRendering: 1
+  fullscreenPassthrough: 0
+  allowDynamicResolution: 0
+  customRenderingSettings: 0
+  invertFaceCulling: 0
+  probeLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  hasPersistentHistory: 0
+  screenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  screenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  allowDeepLearningSuperSampling: 1
+  deepLearningSuperSamplingUseCustomQualitySettings: 0
+  deepLearningSuperSamplingQuality: 0
+  deepLearningSuperSamplingUseCustomAttributes: 0
+  deepLearningSuperSamplingUseOptimalSettings: 1
+  deepLearningSuperSamplingSharpening: 0
+  allowFidelityFX2SuperResolution: 1
+  fidelityFX2SuperResolutionUseCustomQualitySettings: 0
+  fidelityFX2SuperResolutionQuality: 0
+  fidelityFX2SuperResolutionUseCustomAttributes: 0
+  fidelityFX2SuperResolutionUseOptimalSettings: 1
+  fidelityFX2SuperResolutionEnableSharpening: 0
+  fidelityFX2SuperResolutionSharpening: 0
+  fsrOverrideSharpness: 0
+  fsrSharpness: 0.92
+  exposureTarget: {fileID: 0}
+  materialMipBias: 0
+  m_RenderingPathCustomFrameSettings:
+    bitDatas:
+      data1: 5770166122053453
+      data2: 12934340311651418136
+    lodBias: 1
+    lodBiasMode: 0
+    lodBiasQualityLevel: 0
+    maximumLODLevel: 0
+    maximumLODLevelMode: 0
+    maximumLODLevelQualityLevel: 0
+    sssQualityMode: 0
+    sssQualityLevel: 0
+    sssCustomSampleBudget: 20
+    sssCustomDownsampleSteps: 0
+    msaaMode: 1
+    materialQuality: 0
+  renderingPathCustomFrameSettingsOverrideMask:
+    mask:
+      data1: 0
+      data2: 0
+  defaultFrameSettings: 0
+  m_Version: 9
+  m_ObsoleteRenderingPath: 0
+  m_ObsoleteFrameSettings:
+    overrides: 0
+    enableShadow: 0
+    enableContactShadows: 0
+    enableShadowMask: 0
+    enableSSR: 0
+    enableSSAO: 0
+    enableSubsurfaceScattering: 0
+    enableTransmission: 0
+    enableAtmosphericScattering: 0
+    enableVolumetrics: 0
+    enableReprojectionForVolumetrics: 0
+    enableLightLayers: 0
+    enableExposureControl: 1
+    diffuseGlobalDimmer: 0
+    specularGlobalDimmer: 0
+    shaderLitMode: 0
+    enableDepthPrepassWithDeferredRendering: 0
+    enableTransparentPrepass: 0
+    enableMotionVectors: 0
+    enableObjectMotionVectors: 0
+    enableDecals: 0
+    enableRoughRefraction: 0
+    enableTransparentPostpass: 0
+    enableDistortion: 0
+    enablePostprocess: 0
+    enableOpaqueObjects: 0
+    enableTransparentObjects: 0
+    enableRealtimePlanarReflection: 0
+    enableMSAA: 0
+    enableAsyncCompute: 0
+    runLightListAsync: 0
+    runSSRAsync: 0
+    runSSAOAsync: 0
+    runContactShadowsAsync: 0
+    runVolumeVoxelizationAsync: 0
+    lightLoopSettings:
+      overrides: 0
+      enableDeferredTileAndCluster: 0
+      enableComputeLightEvaluation: 0
+      enableComputeLightVariants: 0
+      enableComputeMaterialVariants: 0
+      enableFptlForForwardOpaque: 0
+      enableBigTilePrepass: 0
+      isFptlEnabled: 0
+--- !u!81 &189801292
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189801289}
+  m_Enabled: 1
+--- !u!20 &189801293
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189801289}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 1
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 1
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!114 &189801294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189801289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8ecf8cd3c7ff04f9b1165291e84c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sensitivityX: 300
+  sensitivityY: 300
+  orientation: {fileID: 1760210966}
+--- !u!1 &194502478
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 194502479}
+  - component: {fileID: 194502480}
+  m_Layer: 9
+  m_Name: PipeTemperatureBall
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &194502479
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194502478}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.281, y: 4.766, z: -5.001}
+  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 450403254}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &194502480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194502478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cddc20dc2cf66e408a3fb11913efb0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  slot: {fileID: 1463187921}
+  tempText: {fileID: 19412395}
 --- !u!1 &197327073
 GameObject:
   m_ObjectHideFlags: 0
@@ -9493,7 +10041,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -9508,7 +10056,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -9717,7 +10265,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -9732,7 +10280,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -9753,7 +10301,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 218837738}
-  - component: {fileID: 218837737}
   m_Layer: 9
   m_Name: InfoBall
   m_TagString: Untagged
@@ -9761,24 +10308,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &218837737
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 218837736}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51f9d4a7ce002f745ac110b312eac6b7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  iText: 
-  LHand: {fileID: 1418874854}
-  RHand: {fileID: 238724227}
-  VRHead: {fileID: 0}
-  DesktopHead: {fileID: 0}
-  InfoText: {fileID: 0}
 --- !u!4 &218837738
 Transform:
   m_ObjectHideFlags: 0
@@ -11121,7 +11650,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -11136,7 +11665,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -11993,7 +12522,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -12008,7 +12537,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -12217,7 +12746,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -12232,7 +12761,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -14088,7 +14617,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -14103,7 +14632,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -15020,7 +15549,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -15035,7 +15564,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -18764,6 +19293,93 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 449415361}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &450403253
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 450403254}
+  - component: {fileID: 450403256}
+  - component: {fileID: 450403255}
+  m_Layer: 9
+  m_Name: Visuals
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &450403254
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450403253}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.087626, y: 0.087626, z: 0.087626}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 977544701}
+  m_Father: {fileID: 194502479}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &450403255
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450403253}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 257
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: b23b2f024449e8940b9e6193af4086f2, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &450403256
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450403253}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &452886379
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25185,7 +25801,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -25200,7 +25816,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -26849,7 +27465,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -26864,7 +27480,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -29117,7 +29733,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -29132,7 +29748,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -32033,6 +32649,176 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1796417983}
   m_SourcePrefab: {fileID: 100100000, guid: bf33eb80fea4cac498ebc5c4e2553abf, type: 3}
+--- !u!1001 &977544700
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 450403254}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 11.412138
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 11.412138
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 11.412138
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7967145030960376643, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7967145030960376643, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00818
+      objectReference: {fileID: 0}
+    - target: {fileID: -5886051250288538150, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3475835077294570401, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: -2421408864553827574, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 726532638666801073, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Name
+      value: InfoLine
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4020105265932996285, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4067120027522785300, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937564503410902082, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937564503410902082, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.02143
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_AABB.m_Center.x
+      value: 0.0003973788
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_AABB.m_Center.y
+      value: 0.01524807
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_AABB.m_Center.z
+      value: -0.014610797
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_AABB.m_Extent.x
+      value: 0.0034383058
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_AABB.m_Extent.y
+      value: 0.015748069
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_AABB.m_Extent.z
+      value: 0.014610795
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3dda5c3319fe87c408c8fcc8d0cd3d01, type: 2}
+    - target: {fileID: 8216572847574158564, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3dda5c3319fe87c408c8fcc8d0cd3d01, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -3475835077294570401, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 6937564503410902082, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 19412394}
+    - targetCorrespondingSourceObject: {fileID: 6937564503410902082, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1137945705}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+--- !u!4 &977544701 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+  m_PrefabInstance: {fileID: 977544700}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &977544702 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6937564503410902082, guid: 12e9009faaf4c0d40a0986f411ef9fb8, type: 3}
+  m_PrefabInstance: {fileID: 977544700}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &988836588
 GameObject:
   m_ObjectHideFlags: 0
@@ -32898,7 +33684,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -32913,7 +33699,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -35637,6 +36423,92 @@ Transform:
   - {fileID: 1664874552}
   m_Father: {fileID: 388094992}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1137945704
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1137945705}
+  - component: {fileID: 1137945707}
+  - component: {fileID: 1137945706}
+  m_Layer: 9
+  m_Name: DropShade
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1137945705
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1137945704}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7071068, y: -0.7071068, z: 0.00000023841858, w: -0.00000004415036}
+  m_LocalPosition: {x: -0.0038868587, y: -0.010183312, z: -0.0011917183}
+  m_LocalScale: {x: 0.03234687, y: 0.022515168, z: 0.03234687}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 977544702}
+  m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
+--- !u!23 &1137945706
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1137945704}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 257
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ef648a6f6eb554942bc90301df9801ae, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1137945707
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1137945704}
+  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &1144937020
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -39382,7 +40254,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -39397,7 +40269,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -39929,7 +40801,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -39944,7 +40816,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -42212,7 +43084,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -42227,7 +43099,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -44895,8 +45767,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1.0000002, z: 6.123235e-17}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0000002, z: 0}
+  m_Center: {x: 0, y: 0, z: 3.0616175e-17}
 --- !u!23 &1460477076
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -45202,7 +46074,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -45217,7 +46089,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -46842,7 +47714,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -46857,7 +47729,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -47229,6 +48101,52 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 67a704ed88c736249b62b94aeddf1496, type: 3}
   m_PrefabInstance: {fileID: 1566805818}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1569354329
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1569354330}
+  - component: {fileID: 1569354331}
+  m_Layer: 0
+  m_Name: CameraRig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1569354330
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569354329}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.358, y: 1.55, z: -3.426}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 189801290}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1569354331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569354329}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b4c4ae0a73709342b090201ebc14ec7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cameraPosition: {fileID: 1579128380}
 --- !u!1001 &1574852138
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -47400,6 +48318,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 4b1bb3a649d678b4aa84cbf31e20c82f, type: 3}
   m_PrefabInstance: {fileID: 1575454448}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1579128379
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1579128380}
+  m_Layer: 0
+  m_Name: CameraPosition
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1579128380
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1579128379}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.621, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 98951042}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1581454163 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 11e824469728fa046b70af771c048bdb, type: 3}
@@ -51316,7 +52265,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -51331,7 +52280,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -52399,6 +53348,37 @@ LightProbeGroup:
   - {x: -4.763202, y: -0.99999976, z: -5.499408}
   - {x: -4.763202, y: 4.765607, z: -5.499408}
   m_Dering: 1
+--- !u!1 &1760210965
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1760210966}
+  m_Layer: 0
+  m_Name: Orientation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1760210966
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1760210965}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 98951042}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1762383154
 GameObject:
   m_ObjectHideFlags: 0
@@ -52552,7 +53532,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -52567,7 +53547,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -53623,7 +54603,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -53638,7 +54618,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -57561,7 +58541,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -57576,7 +58556,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -59307,7 +60287,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -59322,7 +60302,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -59721,7 +60701,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -59736,7 +60716,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -60027,7 +61007,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -60042,7 +61022,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -62815,7 +63795,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -62830,7 +63810,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -63140,6 +64120,116 @@ MonoBehaviour:
   m_ObsoleteUseShadowQualitySettings: 0
   m_ObsoleteCustomShadowResolution: 512
   m_ObsoleteContactShadows: 0
+--- !u!1 &2021662751
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2021662752}
+  - component: {fileID: 2021662755}
+  - component: {fileID: 2021662754}
+  - component: {fileID: 2021662753}
+  m_Layer: 0
+  m_Name: PlayerModel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2021662752
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021662751}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 98951042}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!136 &2021662753
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021662751}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.4
+  m_Height: 1.8
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &2021662754
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021662751}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 73c176f402d2c2f4d929aa5da7585d17, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &2021662755
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021662751}
+  m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!4 &2024293003 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5111893d9adcaa043a6aed9dbb19055b, type: 3}
@@ -65075,7 +66165,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -65090,7 +66180,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -65406,7 +66496,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -65421,7 +66511,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -65918,7 +67008,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -65933,7 +67023,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -66526,7 +67616,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -66541,7 +67631,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -88527,7 +89617,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -88542,7 +89632,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -89381,7 +90471,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -89396,7 +90486,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -89897,7 +90987,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -89912,7 +91002,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -91924,7 +93014,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -91939,7 +93029,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -92795,7 +93885,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -92810,7 +93900,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -93178,7 +94268,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -93193,7 +94283,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -93952,7 +95042,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -93967,7 +95057,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -94066,7 +95156,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -94081,7 +95171,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -97033,7 +98123,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -97048,7 +98138,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -97955,7 +99045,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -97970,7 +99060,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -98854,7 +99944,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -98869,7 +99959,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -100406,7 +101496,7 @@ MonoBehaviour:
   OnHighlightBegin:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: enableGizmo
         m_Mode: 2
@@ -100421,7 +101511,7 @@ MonoBehaviour:
   OnHighlightEnd:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 218837737}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: VR_InfoElement, Assembly-CSharp
         m_MethodName: disableGizmo
         m_Mode: 1
@@ -100623,6 +101713,7 @@ SceneRoots:
   - {fileID: 168214390}
   - {fileID: 1691846268}
   - {fileID: 218837738}
+  - {fileID: 194502479}
   - {fileID: 1269519405}
   - {fileID: 168591021}
   - {fileID: 2099940511}
@@ -100630,3 +101721,5 @@ SceneRoots:
   - {fileID: 310403529}
   - {fileID: 1050217624}
   - {fileID: 1779911430}
+  - {fileID: 98951042}
+  - {fileID: 1569354330}
